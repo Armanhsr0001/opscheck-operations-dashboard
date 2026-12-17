@@ -1,0 +1,18 @@
+OpsCheck sample run summary
+===========================
+Records checked: 120
+Accepted records: 109
+Flagged records: 11
+Paid revenue from accepted records: INR 67,922.75
+
+Issues found:
+- Total amount mismatch: 3 record(s)
+- Duplicate order ID: 2 record(s)
+- Missing category: 1 record(s)
+- Missing region: 1 record(s)
+- Invalid unit price: 1 record(s)
+- Invalid quantity: 1 record(s)
+- Invalid discount: 1 record(s)
+- Invalid order date: 1 record(s)
+- Invalid payment status: 1 record(s)
+- Invalid delivery status: 1 record(s)

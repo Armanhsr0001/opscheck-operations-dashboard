@@ -1,0 +1,121 @@
+order_id,order_date,region,category,quantity,unit_price,discount_pct,total_amount,payment_status,delivery_status
+ORD-0001,2026-10-24,East,Home,5,799,10,3595.5,Failed,Delivered
+ORD-0002,2026-11-22,West,Fashion,1,299,15,254.15,Failed,Processing
+ORD-0003,2026-10-09,South,Home,2,999,0,1998.0,Pending,Cancelled
+ORD-0004,2026-10-20,West,Electronics,5,199,0,995.0,Refunded,In Transit
+ORD-0005,2026-11-28,East,Electronics,4,2499,20,7996.8,Refunded,Cancelled
+ORD-0006,2026-10-04,West,Fashion,5,199,10,895.5,Paid,Processing
+ORD-0007,2026-10-14,South,Fashion,2,199,20,318.4,Paid,Cancelled
+ORD-0008,2026-10-13,,Fashion,1,2499,10,2249.1,Failed,Cancelled
+ORD-0009,2026-10-07,East,Fashion,3,299,10,807.3,Paid,Delivered
+ORD-0010,2026-11-17,East,Books,3,199,15,507.45,Paid,In Transit
+ORD-0011,2026-11-17,West,Electronics,3,499,0,1497.0,Pending,Processing
+ORD-0012,2026-11-22,West,Home,4,1499,20,4796.8,Pending,Cancelled
+ORD-0013,2026-11-28,South,Electronics,2,1499,0,2998.0,Failed,Cancelled
+ORD-0014,2026-11-29,West,Electronics,3,199,5,567.15,Failed,Cancelled
+ORD-0015,2026-11-04,North,Home,-2,799,0,3196.0,Pending,Cancelled
+ORD-0016,2026-10-04,West,Books,5,299,10,1345.5,Refunded,In Transit
+ORD-0017,2026-11-10,West,Electronics,5,799,20,3196.0,Refunded,In Transit
+ORD-0018,2026-11-22,South,Fashion,2,799,10,1438.2,Paid,Processing
+ORD-0019,2026-11-07,South,Home,1,2499,10,2249.1,Failed,Cancelled
+ORD-0020,2026-10-20,West,Fashion,2,2499,5,4748.1,Refunded,Delivered
+ORD-0021,2026-10-01,South,Home,5,199,20,796.0,Refunded,Processing
+ORD-0022,2026-10-09,West,Books,4,2499,125,7996.8,Paid,Cancelled
+ORD-0023,2026-11-22,West,Fashion,3,299,0,897.0,Failed,In Transit
+ORD-0024,2026-11-03,North,Electronics,1,499,0,499.0,Paid,Processing
+ORD-0025,2026-11-19,North,Electronics,3,999,5,2847.15,Refunded,In Transit
+ORD-0026,2026-11-20,North,Books,1,2499,15,2124.15,Paid,Delivered
+ORD-0027,2026-10-18,East,Fashion,2,999,10,1798.2,Refunded,Processing
+ORD-0028,2026-10-06,North,Fashion,1,999,10,899.1,Failed,Cancelled
+ORD-0029,2026-11-04,South,Books,1,499,5,474.05,Failed,Processing
+ORD-0030,2026-10-05,West,Fashion,1,499,5,549.05,Pending,Processing
+ORD-0031,2026-11-02,South,Fashion,3,299,5,852.15,Paid,Processing
+ORD-0032,2026-11-19,South,Home,4,999,15,3396.6,Pending,Cancelled
+ORD-0033,2026-11-29,West,Electronics,4,2499,10,8996.4,Pending,In Transit
+ORD-0034,2026-10-28,East,Books,2,2499,5,4748.1,Pending,Cancelled
+ORD-0035,2026-11-02,South,Fashion,2,799,10,1438.2,Paid,Delivered
+ORD-0036,2026-10-28,North,Books,3,799,0,2397.0,Pending,In Transit
+ORD-0037,2026-10-19,East,Books,1,499,0,499.0,Complete,In Transit
+ORD-0038,2026-10-20,West,Fashion,2,1499,10,2698.2,Pending,Processing
+ORD-0039,2026-10-16,South,Home,1,2499,10,2249.1,Failed,Processing
+ORD-0040,2026-10-20,West,Home,4,499,0,1996.0,Failed,Delivered
+ORD-0041,2026-11-07,North,Fashion,1,2499,20,1999.2,Refunded,Processing
+ORD-0042,2026-11-14,East,Books,4,999,10,3596.4,Pending,Processing
+ORD-0043,2026-11-24,East,Home,2,299,5,568.1,Pending,Processing
+ORD-0044,not-a-date,South,Books,1,799,5,759.05,Refunded,Delivered
+ORD-0045,2026-11-19,West,Home,2,299,15,508.3,Refunded,Processing
+ORD-0046,2026-10-21,West,Home,4,499,5,1896.2,Pending,Processing
+ORD-0047,2026-10-27,West,Electronics,1,799,0,799.0,Pending,Processing
+ORD-0048,2026-10-09,South,Home,1,499,15,424.15,Failed,In Transit
+ORD-0049,2026-10-19,West,Electronics,1,2499,0,2499.0,Paid,Cancelled
+ORD-0050,2026-11-04,East,Books,5,1499,10,6745.5,Failed,Delivered
+ORD-0051,2026-10-19,North,Electronics,1,1499,20,1199.2,Failed,Cancelled
+ORD-0052,2026-11-30,South,Electronics,5,499,15,2120.75,Paid,Cancelled
+ORD-0053,2026-10-22,West,Fashion,3,799,15,2037.45,Pending,Delivered
+ORD-0054,2026-10-23,South,Books,5,2499,0,12495.0,Paid,Delivered
+ORD-0055,2026-11-30,North,Books,1,1499,15,1274.15,Pending,In Transit
+ORD-0056,2026-10-04,East,Electronics,5,2499,15,10620.75,Paid,Delivered
+ORD-0057,2026-10-20,East,Fashion,2,799,5,1518.1,Failed,Delivered
+ORD-0058,2026-10-01,West,Electronics,4,199,15,676.6,Failed,Cancelled
+ORD-0059,2026-11-25,West,Electronics,4,unknown,0,9996.0,Refunded,Cancelled
+ORD-0060,2026-11-23,South,Electronics,5,199,20,796.0,Failed,Delivered
+ORD-0061,2026-11-13,South,Fashion,2,2499,20,3998.4,Refunded,Delivered
+ORD-0062,2026-11-21,North,Books,1,2499,15,2124.15,Refunded,Processing
+ORD-0063,2026-11-06,West,Home,3,999,5,2847.15,Pending,Cancelled
+ORD-0064,2026-10-31,East,Home,2,1499,10,2698.2,Paid,In Transit
+ORD-0065,2026-10-29,West,Fashion,5,799,5,3795.25,Refunded,Delivered
+ORD-0066,2026-10-01,East,Electronics,2,199,5,378.1,Failed,Cancelled
+ORD-0067,2026-11-04,North,Electronics,4,799,0,3196.0,Failed,Cancelled
+ORD-0068,2026-11-07,East,Home,2,2499,10,4498.2,Failed,Processing
+ORD-0069,2026-10-02,South,Books,4,199,5,756.2,Pending,Processing
+ORD-0070,2026-10-12,West,Books,5,199,0,995.0,Refunded,Delivered
+ORD-0071,2026-10-10,North,Books,3,299,5,852.15,Failed,In Transit
+ORD-0072,2026-11-14,East,Fashion,4,299,15,1016.6,Refunded,Processing
+ORD-0071,2026-10-16,West,Home,1,299,0,299.0,Failed,Delivered
+ORD-0074,2026-10-17,East,Books,3,999,20,2397.6,Failed,Processing
+ORD-0075,2026-11-17,South,Home,1,799,10,719.1,Pending,Delivered
+ORD-0076,2026-11-15,North,Home,1,499,0,499.0,Failed,Cancelled
+ORD-0077,2026-10-12,South,Electronics,2,299,20,478.4,Refunded,Delivered
+ORD-0078,2026-10-22,West,Electronics,4,799,15,2716.6,Paid,Delivered
+ORD-0079,2026-10-19,West,Electronics,1,999,5,949.05,Pending,Cancelled
+ORD-0080,2026-11-23,South,Fashion,2,2499,10,4498.2,Failed,Processing
+ORD-0081,2026-11-22,East,Books,2,999,15,1698.3,Pending,In Transit
+ORD-0082,2026-11-28,East,Books,5,999,15,4245.75,Failed,Delivered
+ORD-0083,2026-10-09,East,Electronics,5,1499,10,6745.5,Paid,Cancelled
+ORD-0084,2026-11-07,North,Home,1,199,10,179.1,Paid,Cancelled
+ORD-0085,2026-10-31,East,Home,2,799,20,1278.4,Refunded,Processing
+ORD-0086,2026-11-21,West,Electronics,2,999,5,1898.1,Pending,In Transit
+ORD-0087,2026-10-27,South,Books,5,1499,0,7495.0,Failed,Cancelled
+ORD-0088,2026-10-29,South,Fashion,5,299,10,1345.5,Failed,Cancelled
+ORD-0089,2026-10-17,West,Books,1,1499,15,1274.15,Paid,In Transit
+ORD-0090,2026-10-01,South,Electronics,4,1499,10,5396.4,Refunded,Cancelled
+ORD-0091,2026-11-28,East,Fashion,1,999,10,899.1,Failed,In Transit
+ORD-0092,2026-11-01,North,,1,299,0,299.0,Paid,Processing
+ORD-0093,2026-11-22,South,Fashion,3,2499,20,5997.6,Failed,Cancelled
+ORD-0094,2026-10-01,East,Fashion,5,999,0,4995.0,Paid,In Transit
+ORD-0095,2026-11-13,West,Electronics,5,2499,5,11870.25,Failed,Delivered
+ORD-0096,2026-10-24,North,Home,5,2499,20,9996.0,Failed,Cancelled
+ORD-0097,2026-11-02,North,Fashion,5,1499,5,7120.25,Refunded,Delivered
+ORD-0098,2026-10-18,West,Home,3,2499,20,5997.6,Pending,Cancelled
+ORD-0099,2026-10-30,East,Electronics,1,999,5,949.05,Pending,Delivered
+ORD-0100,2026-11-20,South,Fashion,1,299,5,284.05,Failed,Processing
+ORD-0101,2026-11-04,West,Home,1,199,15,169.15,Paid,Cancelled
+ORD-0102,2026-10-01,West,Books,4,799,20,2556.8,Pending,Delivered
+ORD-0103,2026-10-21,South,Home,1,199,10,179.1,Pending,Processing
+ORD-0104,2026-11-23,South,Home,1,2499,10,2249.1,Failed,In Transit
+ORD-0105,2026-11-28,East,Electronics,3,999,5,2847.15,Paid,Processing
+ORD-0106,2026-10-27,West,Fashion,3,1499,20,3597.6,Pending,In Transit
+ORD-0107,2026-10-25,East,Home,2,499,10,898.2,Pending,Processing
+ORD-0108,2026-10-18,North,Home,5,499,5,2370.25,Failed,Shipped
+ORD-0109,2026-10-26,West,Fashion,3,799,10,2157.3,Pending,In Transit
+ORD-0110,2026-11-06,West,Fashion,1,999,10,899.1,Pending,In Transit
+ORD-0111,2026-11-30,North,Home,3,999,15,2547.45,Pending,In Transit
+ORD-0112,2026-10-08,West,Fashion,2,2499,0,4998.0,Paid,In Transit
+ORD-0113,2026-10-23,East,Electronics,2,999,5,1898.1,Pending,Cancelled
+ORD-0114,2026-11-28,East,Fashion,4,999,0,3996.0,Paid,Processing
+ORD-0115,2026-10-14,East,Home,3,499,5,1422.15,Refunded,Processing
+ORD-0116,2026-11-22,West,Electronics,1,199,5,189.05,Paid,Delivered
+ORD-0117,2026-11-14,South,Fashion,3,999,15,2547.45,Failed,Cancelled
+ORD-0118,2026-11-01,South,Electronics,1,199,15,169.15,Failed,In Transit
+ORD-0119,2026-10-11,North,Books,2,999,0,1998.0,Refunded,In Transit
+ORD-0120,2026-10-15,North,Electronics,1,499,0,499.0,Paid,In Transit
